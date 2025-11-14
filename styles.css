@@ -1,0 +1,243 @@
+/*
+    -------------------------------------------
+    Estilos Generales y Fondo de Pantalla
+    -------------------------------------------
+*/
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    /* Fondo de pantalla de Agencia de Vuelo (Asegúrate de tener esta imagen) */
+    background-image: url('https://images.unsplash.com/photo-1542152363-d14f494916a2?fit=crop&w=1920&h=1080&q=80'); /* Reemplaza con una URL/ruta de imagen real de alta calidad */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Mantiene el fondo fijo al hacer scroll */
+}
+
+/* Aplica un overlay semitransparente para que el texto sea legible */
+.inicio-bg {
+    background-color: rgba(255, 255, 255, 0.7); /* Blanco semitransparente */
+}
+
+header {
+    background-color: #007BFF; /* Azul de agencia */
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+/*
+    -------------------------------------------
+    Barra de Navegación (Menú)
+    -------------------------------------------
+*/
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 0;
+    transition: color 0.3s, border-bottom 0.3s;
+    border-bottom: 3px solid transparent;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #FFC107; /* Amarillo/Dorado para hover y activo */
+    border-bottom: 3px solid #FFC107;
+}
+
+
+/*
+    -------------------------------------------
+    Contenido Principal
+    -------------------------------------------
+*/
+.content {
+    flex-grow: 1;
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: rgba(255, 255, 255, 0.95); /* Contenedor de contenido casi opaco */
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.hero h2 {
+    font-size: 2.5em;
+    color: #0056b3;
+    margin-bottom: 10px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #28A745; /* Verde para llamada a la acción */
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #1e7e34;
+}
+
+.cta-small {
+    display: inline-block;
+    background-color: #FF5733; /* Naranja para reserva */
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1em;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.cta-small:hover {
+    background-color: #C70039;
+}
+
+
+/*
+    -------------------------------------------
+    Estilos del Formulario
+    -------------------------------------------
+*/
+
+.form-section {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.reservation-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.reservation-form input[type="text"],
+.reservation-form input[type="email"],
+.reservation-form input[type="date"],
+.reservation-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Importante para el padding */
+}
+
+/*
+    -------------------------------------------
+    Estilos Paquetes y Combos (Diseño Circular)
+    -------------------------------------------
+*/
+
+.package-grid, .combo-grid {
+    text-align: center;
+}
+
+.packages-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.package-item {
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    width: 300px; /* Ancho fijo para el item */
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.package-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.circle-item .package-image {
+    width: 150px; /* Tamaño del círculo */
+    height: 150px;
+    border-radius: 50%; /* Hace la imagen circular */
+    margin: 0 auto 15px auto;
+    background-size: cover;
+    background-position: center;
+    border: 5px solid #007BFF; /* Borde azul para destacar */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.package-item h3 {
+    color: #007BFF;
+    margin-top: 5px;
+}
+
+.package-item .price,
+.package-item .price-combo {
+    display: block;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #dc3545; /* Rojo para el precio */
+    margin: 10px 0;
+}
+
+/* Fondos específicos para las imágenes (debes tener estas imágenes) */
+.paris-bg { background-image: url('https://images.unsplash.com/photo-1543349689-985d1e21b19e?fit=crop&w=150&h=150&q=80'); }
+.tokyo-bg { background-image: url('https://images.unsplash.com/photo-1540959733332-eab4deeed6a2?fit=crop&w=150&h=150&q=80'); }
+.cuzco-bg { background-image: url('https://images.unsplash.com/photo-1526392060370-d70c48e89f89?fit=crop&w=150&h=150&q=80'); }
+.london-bg { background-image: url('https://images.unsplash.com/photo-1520111586940-7e3e7f4c4a6b?fit=crop&w=150&h=150&q=80'); }
+.caribbean-bg { background-image: url('https://images.unsplash.com/photo-1529124237149-1667b2d2f70b?fit=crop&w=150&h=150&q=80'); }
+.mediterranean-bg { background-image: url('https://images.unsplash.com/photo-1563765108343-fc05779c1626?fit=crop&w=150&h=150&q=80'); }
+
+/*
+    -------------------------------------------
+    Estilos del Footer
+    -------------------------------------------
+*/
+
+footer {
+    background-color: #343a40; /* Gris oscuro/Negro */
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: auto; /* Empuja el footer hacia abajo */
+    font-size: 0.9em;
+}
